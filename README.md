@@ -444,11 +444,35 @@ SyntaxLab is an academic Compiler Construction Lab project. Its core compiler pi
 ## Author
 
 **Hridoy Kumar Singha**
-Computer Science and Engineering Student  
+
+Department of Computer Science and Engineering  
 Metropolitan University, Sylhet, Bangladesh
+
 **Project:** SyntaxLab — Mini Compiler
+
 **GitHub:** [@hridoyKsingha](https://github.com/hridoyKsingha)
+
 **LinkedIn:** [Hridoy Kumar Singha](https://www.linkedin.com/in/hridoy-kumar-singha/)
+
+
+
+## Course Instructor & Project Evaluation Faculty
+
+**Mahbuba Akther Liza**
+
+Lecturer  
+Department of Computer Science and Engineering  
+Metropolitan University, Sylhet, Bangladesh
+
+**LinkedIn:** [Mahbuba Akther Liza](https://www.linkedin.com/in/mahbuba-akther-liza-770229289/)
+
+---
+
+If you find this project useful, consider giving the repository a star!
+
+---
+
+If you find this project useful, consider giving the repository a star!
 
 ---
 
