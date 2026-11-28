@@ -1,0 +1,5 @@
+
+int age = 20;
+int score = ;
+int total = 30;
+print(total);

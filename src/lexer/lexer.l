@@ -5,9 +5,18 @@
 #include <string.h>
 #include "../ast/ast.h"
 #include "../parser/parser.tab.h"
+
+extern int lexical_errors;
+extern YYLTYPE yylloc;
+
+#define YY_USER_ACTION \
+    do { \
+        yylloc.first_line = yylineno; \
+        yylloc.last_line = yylineno; \
+    } while (0);
 %}
 
-%option noyywrap
+%option noyywrap yylineno
 
 %%
 
@@ -22,6 +31,14 @@
 
 "true"      { return TRUE; }
 "false"     { return FALSE; }
+
+"//"[^\r\n]* {
+    /* Ignore single-line comments */
+}
+
+\/\*([^*]|\*+[^*/])*\*+\/ {
+    /* Ignore block comments */
+}
 
 "=="        { return EQ; }
 "!="        { return NE; }
@@ -47,7 +64,7 @@
     return IDENTIFIER;
 }
 
-"+"|"-"|"*"|"/" {
+"+"|"-"|"*"|"/"|"%" {
     return yytext[0];
 }
 
@@ -55,16 +72,18 @@
     return yytext[0];
 }
 
-"//".* {
-    /* Ignore single-line comments */
-}
-
-[ \t\n]+ {
+[ \t\r\n]+ {
     /* Ignore whitespace */
 }
 
 . {
-    printf("UNKNOWN: %s\n", yytext);
+    lexical_errors++;
+
+    fprintf(stderr,
+            "Lexical Error at line %d: invalid token '%s'\n",
+            yylloc.first_line, yytext);
+
+    return INVALID;
 }
 
 %%

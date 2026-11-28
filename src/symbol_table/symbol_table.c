@@ -35,7 +35,10 @@ Symbol *symbol_table_lookup(const char *name)
     return NULL;
 }
 
-int symbol_table_insert(const char *name, const char *type)
+int symbol_table_insert(
+    const char *name,
+    const char *type,
+    int line_declared)
 {
     Symbol *current = symbol_table;
 
@@ -58,6 +61,7 @@ int symbol_table_insert(const char *name, const char *type)
     new_symbol->name = copy_text(name);
     new_symbol->type = copy_text(type);
     new_symbol->scope_level = current_scope;
+    new_symbol->line_declared = line_declared;
     new_symbol->next = symbol_table;
 
     symbol_table = new_symbol;
@@ -95,14 +99,19 @@ void symbol_table_print(void)
     Symbol *current = symbol_table;
 
     printf("\n========== SYMBOL TABLE ==========\n");
-    printf("%-15s %-10s %-10s\n",
-           "Variable", "Data Type", "Scope");
+
+    printf("%-15s %-10s %-10s %-15s\n",
+           "Variable",
+           "Data Type",
+           "Scope",
+           "Line Declared");
 
     while (current != NULL) {
-        printf("%-15s %-10s %-10d\n",
+        printf("%-15s %-10s %-10d %-15d\n",
                current->name,
                current->type,
-               current->scope_level);
+               current->scope_level,
+               current->line_declared);
 
         current = current->next;
     }

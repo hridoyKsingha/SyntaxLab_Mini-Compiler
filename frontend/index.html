@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SyntaxLab - Mini Compiler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SyntaxLab</h1>
+        <p>Web-Based Mini Programming Language Compiler</p>
+    </header>
+
+    <main>
+        <section class="editor-section">
+            <h2>Source Code</h2>
+
+            <textarea id="codeEditor" spellcheck="false">int age = 20;
+print(age);
+
+int count = 3;
+
+while (count > 0) {
+    print(count);
+    count = count - 1;
+}</textarea>
+
+            <button id="compileBtn" onclick="compileCode()">
+                Compile Code
+            </button>
+        </section>
+
+        <section class="results-section">
+            <h2>Compiler Results</h2>
+
+            <div class="output-grid">
+
+                <div class="output-card">
+                    <h3>Abstract Syntax Tree</h3>
+                    <pre id="astOutput">Waiting for compilation...</pre>
+                </div>
+
+                <div class="output-card">
+                    <h3>Three Address Code</h3>
+                    <pre id="tacOutput">Waiting for compilation...</pre>
+                </div>
+
+                <div class="output-card">
+                    <h3>Symbol Table</h3>
+                    <pre id="symbolOutput">Waiting for compilation...</pre>
+                </div>
+
+                <div class="output-card">
+                    <h3>Semantic Errors</h3>
+                    <pre id="semanticOutput">Waiting for compilation...</pre>
+                </div>
+
+            </div>
+
+            <div class="output-card full-width">
+                <h3>Compiler Messages</h3>
+                <pre id="messageOutput">Ready to compile.</pre>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>SyntaxLab | Compiler Construction Lab Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

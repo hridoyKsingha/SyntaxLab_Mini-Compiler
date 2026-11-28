@@ -1,0 +1,11 @@
+int age = 25;
+float price = 10.5;
+bool status = true;
+
+int total = age + 5;
+float amount = age + price;
+bool result = age >= 18 && status;
+
+int wrong = true;
+bool invalid = 10 + 5;
+int decimal = 10.5;

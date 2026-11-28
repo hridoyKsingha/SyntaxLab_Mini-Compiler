@@ -1,0 +1,6 @@
+int age = 25;
+float price = 10.5;
+bool isValid = true;
+int total = 10 + 5 * 2;
+bool result = 10 >= 5 && 8 != 3;
+bool status = !(10 < 5 || 20 == 20);

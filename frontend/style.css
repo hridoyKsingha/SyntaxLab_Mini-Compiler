@@ -1,0 +1,144 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+header {
+    background: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    width: 92%;
+    max-width: 1400px;
+    margin: 30px auto;
+}
+
+.editor-section,
+.results-section {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    margin-bottom: 18px;
+    font-size: 21px;
+}
+
+textarea {
+    width: 100%;
+    height: 280px;
+    padding: 16px;
+    background: #111827;
+    color: #e5e7eb;
+    border: none;
+    border-radius: 6px;
+    resize: vertical;
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 28px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    background: #64748b;
+    cursor: not-allowed;
+}
+
+.output-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.output-card {
+    min-width: 0;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 7px;
+    padding: 16px;
+}
+
+.output-card h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    color: #334155;
+}
+
+pre {
+    min-height: 160px;
+    max-height: 400px;
+    padding: 15px;
+    background: #111827;
+    color: #86efac;
+    border-radius: 5px;
+
+    white-space: pre-wrap !important;
+    overflow-wrap: anywhere;
+    overflow-x: auto;
+    overflow-y: auto;
+
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.full-width {
+    margin-top: 18px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #64748b;
+}
+
+@media (max-width: 768px) {
+    .output-grid {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

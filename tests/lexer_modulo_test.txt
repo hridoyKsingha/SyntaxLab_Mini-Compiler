@@ -1,0 +1,12 @@
+
+/* Testing block comment */
+
+int number = 10; // Testing single-line comment
+int remainder = number % 3;
+
+print remainder;
+print(number);
+
+/* Another
+   multi-line
+   comment */
