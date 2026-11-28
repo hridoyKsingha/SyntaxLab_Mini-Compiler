@@ -36,6 +36,32 @@ The project combines a compiler written in C using Flex and Bison with a Python 
 
 ## Features
 
+## Application Preview
+
+The following screenshot demonstrates the SyntaxLab web interface and its compilation results, including AST, Three Address Code, Symbol Table, and Semantic Analysis.
+
+![SyntaxLab Compiler Demo](docs/screenshots/syntaxlab-demo.png)
+
+
+
+
+## Compiler Architecture
+
+SyntaxLab follows a multi-stage compiler architecture:
+
+```mermaid
+flowchart TD
+    A["Source Code"] --> B["Lexical Analysis - Flex"]
+    B --> C["Syntax Analysis - Bison"]
+    C --> D["Abstract Syntax Tree"]
+    D --> E["Symbol Table"]
+    D --> F["Semantic Analysis"]
+    E --> F
+    F --> G["Three Address Code"]
+    G --> H["Compiler Output"]
+```
+
+
 
 
 \- Lexical analysis using Flex.
