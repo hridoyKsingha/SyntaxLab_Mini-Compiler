@@ -465,19 +465,3 @@ Department of Computer Science and Engineering
 Metropolitan University, Sylhet, Bangladesh
 
 **LinkedIn:** [Mahbuba Akther Liza](https://www.linkedin.com/in/mahbuba-akther-liza-770229289/)
-
----
-
-If you find this project useful, consider giving the repository a star!
-
----
-
-If you find this project useful, consider giving the repository a star!
-
----
-
-If you find this project useful, consider giving the repository a star!
-
----
-
-If you find this project useful, consider giving the repository a star!
